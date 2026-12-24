@@ -18,3 +18,9 @@ _autosave-*
 
 # KiCad cache files.
 fp-info-cache
+
+# KiCad local history.
+.history/
+
+# macOS.
+.DS_Store

@@ -1,0 +1,7 @@
+(version 1)
+# Ladder traces pass between the pads of the 0603 filter capacitors (0.65 mm gap), so 0.3 mm traces leave 0.175 mm.
+# CVDD passes under C22 the same way.
+# Neighbouring ladder nets are only one cell (about 4 V) apart. Applies inside this area only, never to the ground pour.
+(rule "Ladder clearance"
+	(constraint clearance (min 0.17mm))
+	(condition "A.intersectsArea('U1 and ladder: no top pour') && B.intersectsArea('U1 and ladder: no top pour') && A.Type != 'Zone' && B.Type != 'Zone' && (A.NetName == '/VC*' || A.NetName == '/CB*' || A.NetName == '/BAT' || A.NetName == 'CVDD')"))
