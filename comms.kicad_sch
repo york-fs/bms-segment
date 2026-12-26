@@ -1145,7 +1145,7 @@
 		)
 		(uuid "27bfb71b-03e8-4d5a-a634-ffe085b95f27")
 	)
-	(text "NOTE: D401/D402 sit on the IC side of C_ISO with pin 3 to GND, per TI SLUSE81F Fig 8-8. C_ISO still provides the isolation."
+	(text "NOTE: D5/D6 sit on the IC side of C_ISO with pin 3 to GND, per TI SLUSE81F Fig 8-8. C_ISO still provides the isolation."
 		(exclude_from_sim no)
 		(at 25.4 177.8 0)
 		(effects
@@ -1836,7 +1836,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "086306a8-db45-4637-bc8c-1fcf792f7b95")
-		(property "Reference" "R406"
+		(property "Reference" "R60"
 			(at 104.14 144.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1930,7 +1930,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "R406")
+					(reference "R60")
 					(unit 1)
 				)
 			)
@@ -1947,7 +1947,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1219c42f-4003-4081-b525-836b7a1da85a")
-		(property "Reference" "C405"
+		(property "Reference" "C68"
 			(at 83.82 131.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2065,7 +2065,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "C405")
+					(reference "C68")
 					(unit 1)
 				)
 			)
@@ -2082,7 +2082,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15121a77-dcf7-4be3-83a0-8509a06ae819")
-		(property "Reference" "C404"
+		(property "Reference" "C67"
 			(at 129.54 72.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2198,7 +2198,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "C404")
+					(reference "C67")
 					(unit 1)
 				)
 			)
@@ -2291,7 +2291,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b08ca9c-e64b-43f1-ad5c-0c5805110bf9")
-		(property "Reference" "C406"
+		(property "Reference" "C69"
 			(at 83.82 153.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2409,7 +2409,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "C406")
+					(reference "C69")
 					(unit 1)
 				)
 			)
@@ -2426,7 +2426,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "491aa33d-9971-4634-a99f-ea3c71469d71")
-		(property "Reference" "C403"
+		(property "Reference" "C66"
 			(at 129.54 51.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2542,7 +2542,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "C403")
+					(reference "C66")
 					(unit 1)
 				)
 			)
@@ -2559,7 +2559,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63323bb2-f084-48f5-af2e-6cba86555cac")
-		(property "Reference" "R404"
+		(property "Reference" "R58"
 			(at 66.04 136.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2655,7 +2655,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "R404")
+					(reference "R58")
 					(unit 1)
 				)
 			)
@@ -2672,7 +2672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a0bd299-8bc4-4af0-aab2-19da4d7705f8")
-		(property "Reference" "D401"
+		(property "Reference" "D5"
 			(at 126.34 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2760,7 +2760,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "D401")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -2777,7 +2777,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8155362d-20f1-4de2-bd29-db20ff992a2e")
-		(property "Reference" "C402"
+		(property "Reference" "C65"
 			(at 83.82 82.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2895,7 +2895,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "C402")
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -2912,7 +2912,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "856b1f8d-194e-43a2-b73d-30b8abc7d3bc")
-		(property "Reference" "R403"
+		(property "Reference" "R57"
 			(at 104.14 72.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3006,7 +3006,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "R403")
+					(reference "R57")
 					(unit 1)
 				)
 			)
@@ -3023,7 +3023,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85f4eec9-66d1-4067-9c3c-639e72707d72")
-		(property "Reference" "D402"
+		(property "Reference" "D6"
 			(at 126.34 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3111,7 +3111,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "D402")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -3128,7 +3128,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a07be79d-cd40-4a96-bc61-914a8a6537a4")
-		(property "Reference" "R405"
+		(property "Reference" "R59"
 			(at 104.14 123.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3222,7 +3222,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "R405")
+					(reference "R59")
 					(unit 1)
 				)
 			)
@@ -3240,7 +3240,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9040950-f2dc-47dc-ab29-16bde0abbfae")
-		(property "Reference" "L402"
+		(property "Reference" "L2"
 			(at 162.56 127.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3329,7 +3329,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "L402")
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -3346,7 +3346,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3762bc9-3300-44da-adf1-057aa3f75db5")
-		(property "Reference" "C408"
+		(property "Reference" "C71"
 			(at 129.54 143.32 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3462,7 +3462,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "C408")
+					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -3555,7 +3555,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ccb70468-8590-4497-bc31-ebf86d133b85")
-		(property "Reference" "C407"
+		(property "Reference" "C70"
 			(at 129.54 123 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3671,7 +3671,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "C407")
+					(reference "C70")
 					(unit 1)
 				)
 			)
@@ -3688,7 +3688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd073ee5-2ee4-43b7-9c78-e4c25dfa985f")
-		(property "Reference" "R401"
+		(property "Reference" "R55"
 			(at 66.04 65.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3784,7 +3784,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "R401")
+					(reference "R55")
 					(unit 1)
 				)
 			)
@@ -3801,7 +3801,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd1bb07c-6acc-4099-a426-dddf6af25d0f")
-		(property "Reference" "C401"
+		(property "Reference" "C64"
 			(at 83.82 59.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3919,7 +3919,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "C401")
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -4012,7 +4012,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6913d30-1704-4bd3-bfe5-9ceeb9ca65ba")
-		(property "Reference" "R402"
+		(property "Reference" "R56"
 			(at 104.14 52.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4106,7 +4106,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "R402")
+					(reference "R56")
 					(unit 1)
 				)
 			)
@@ -4199,7 +4199,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "faad8954-e9e5-405a-b3d1-3070d44b00ea")
-		(property "Reference" "L401"
+		(property "Reference" "L1"
 			(at 162.56 56.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4288,7 +4288,7 @@
 		(instances
 			(project "bms-segment"
 				(path "/a06ed385-ca88-4795-a9bb-8a77bd9f8e15/e71c22ca-c1d2-4d14-9504-db91593676eb"
-					(reference "L401")
+					(reference "L1")
 					(unit 1)
 				)
 			)
