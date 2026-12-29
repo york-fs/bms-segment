@@ -11336,7 +11336,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2n / 2kV"
+		(property "Value" "4.7n / 1kV"
 			(at 0 1.85 180)
 			(layer "F.Fab")
 			(uuid "2cdc0bc4-fced-4e8d-a5c9-0bb7721e3d3a")
@@ -11381,7 +11381,7 @@
 				)
 			)
 		)
-		(property "VRating" "2000V"
+		(property "VRating" "1000V"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11420,7 +11420,7 @@
 				)
 			)
 		)
-		(property "Mfr" "Knowles"
+		(property "Mfr" "Wurth Elektronik"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11433,7 +11433,7 @@
 				)
 			)
 		)
-		(property "Mfr #" "1206J2K00222KXR"
+		(property "Mfr #" "885342208020"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17047,7 +17047,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2n / 2kV"
+		(property "Value" "4.7n / 1kV"
 			(at 0 1.85 180)
 			(layer "F.Fab")
 			(uuid "bf90fef1-d375-49cd-9a5d-5fd121feacb9")
@@ -17092,7 +17092,7 @@
 				)
 			)
 		)
-		(property "VRating" "2000V"
+		(property "VRating" "1000V"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17131,7 +17131,7 @@
 				)
 			)
 		)
-		(property "Mfr" "Knowles"
+		(property "Mfr" "Wurth Elektronik"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17144,7 +17144,7 @@
 				)
 			)
 		)
-		(property "Mfr #" "1206J2K00222KXR"
+		(property "Mfr #" "885342208020"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22899,7 +22899,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2n / 2kV"
+		(property "Value" "4.7n / 1kV"
 			(at 0 1.85 180)
 			(layer "F.Fab")
 			(uuid "76e3c5a5-3683-4018-9c15-b19ae6dd2647")
@@ -22944,7 +22944,7 @@
 				)
 			)
 		)
-		(property "VRating" "2000V"
+		(property "VRating" "1000V"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22983,7 +22983,7 @@
 				)
 			)
 		)
-		(property "Mfr" "Knowles"
+		(property "Mfr" "Wurth Elektronik"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22996,7 +22996,7 @@
 				)
 			)
 		)
-		(property "Mfr #" "1206J2K00222KXR"
+		(property "Mfr #" "885342208020"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34570,7 +34570,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2n / 2kV"
+		(property "Value" "4.7n / 1kV"
 			(at 0 1.85 180)
 			(layer "F.Fab")
 			(uuid "d4d65b5d-5d9b-45f2-aeed-bdfaa38c1129")
@@ -34615,7 +34615,7 @@
 				)
 			)
 		)
-		(property "VRating" "2000V"
+		(property "VRating" "1000V"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34654,7 +34654,7 @@
 				)
 			)
 		)
-		(property "Mfr" "Knowles"
+		(property "Mfr" "Wurth Elektronik"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34667,7 +34667,7 @@
 				)
 			)
 		)
-		(property "Mfr #" "1206J2K00222KXR"
+		(property "Mfr #" "885342208020"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
