@@ -6,27 +6,24 @@
 ![ERC Status](https://img.shields.io/endpoint?url=https%3A%2F%2Fyork-fs.github.io%2Fbms-segment%2Ferc.json)
 ![DRC Status](https://img.shields.io/endpoint?url=https%3A%2F%2Fyork-fs.github.io%2Fbms-segment%2Fdrc.json)
 
-The BMS segment board is part of the car's distributed BMS design. It connects to a series string of up to 16 cells and
-connects over an isolated I2C interface to the BMS master board to transfer cell voltage and temperature measurements.
+The BMS segment board is part of the car's distributed BMS. It measures the cell voltages and temperatures of one 14-cell
+battery segment, balances the cells, and reports to the AMS board over an isolated daisy chain.
 
 [Latest Release](https://github.com/york-fs/bms-segment/releases/latest)
 [Interactive BOM](https://york-fs.github.io/bms-segment/ibom.html)
 
 ## Features
 
-* **Up to 16-Cell Voltage Measurement Frontend with Passive Balancing**
-  * Utilises the MAX14921 analog frontend IC
-* **Buck Converter to Derive On-Board Power From the Connected Segment**
-  * Around 120 uA quiescent current consumption in standby
-* **Isolated I2C Communication to the Master Board**
-* **Up to 24 Connected Thermistors**
-  * Four onboard thermistors spread across the cell balancers
-  * Twenty external thermistors across two JST PUD connectors
-* **Short Circuit Protection on the External Thermistors**
-* **Daughter Board Design for Connecting Cell Taps**
-  * Allows any cell tap connector to be used and the ability to use any cell count between 3 and 16
+* **14-Cell Voltage Measurement** using the TI BQ79614-Q1
+* **Passive Balancing** at about 0.4 A per cell, with a status LED for each cell
+* **14 External Thermistors**, protected against a wire touching a cell, plus two onboard
+* **Isolated Daisy Chain** with two ports, so segments can be linked in a ring
+* **Powered From the Segment**
+* **Fused Daughter Board** ([`daughter-14s`](daughter-14s)) connecting the cell taps
 
-![Render Preview](https://york-fs.github.io/bms-segment/render.jpg)
+![Render Preview](docs/render.jpg)
+
+![Daughter Board Render Preview](docs/render-daughter-14s.jpg)
 
 ## Cloning
 
